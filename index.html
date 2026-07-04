@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IntelliBot AI - Tic Tac Toe</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<header>
+
+<h1>🎮 AI Tic-Tac-Toe</h1>
+
+<p>Challenge the Intelligent AI Opponent</p>
+
+</header>
+
+<div class="scoreboard">
+
+<div class="score-card">
+
+<h3>😊 Player</h3>
+
+<h2 id="playerScore">0</h2>
+
+</div>
+
+<div class="score-card">
+
+<h3>🤖 AI</h3>
+
+<h2 id="aiScore">0</h2>
+
+</div>
+
+<div class="score-card">
+
+<h3>🤝 Draw</h3>
+
+<h2 id="drawScore">0</h2>
+
+</div>
+
+</div>
+
+<div class="status">
+
+<h2 id="statusText">
+
+Your Turn (X)
+
+</h2>
+
+</div>
+
+<div class="board" id="board">
+
+<div class="cell" data-index="0"></div>
+
+<div class="cell" data-index="1"></div>
+
+<div class="cell" data-index="2"></div>
+
+<div class="cell" data-index="3"></div>
+
+<div class="cell" data-index="4"></div>
+
+<div class="cell" data-index="5"></div>
+
+<div class="cell" data-index="6"></div>
+
+<div class="cell" data-index="7"></div>
+
+<div class="cell" data-index="8"></div>
+
+</div>
+
+<div class="buttons">
+
+<button id="restartBtn">
+
+Restart Game
+
+</button>
+
+<button id="newGameBtn">
+
+New Match
+
+</button>
+
+</div>
+
+<footer>
+
+<p>
+
+Developed using HTML, CSS and JavaScript
+
+</p>
+
+</footer>
+
+</div>
+
+<script src="ai.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
